@@ -13,7 +13,9 @@
 
 ▶ **Watch both 15-second videos:** [project page](https://85913286lcr.github.io/ai-fashion-video-pilot/) · or play them here:
 
-<!-- VIDEOS: drag topazette.mp4 and lovebonito.mp4 here in the GitHub editor -->
+https://github.com/user-attachments/assets/bd99ae35-b7c2-444b-87bb-b7ece034f438
+
+https://github.com/user-attachments/assets/778a479b-8a8e-4fce-977c-680f66953c10
 
 I wanted to see what a Creative AI pilot could look like for a fashion seller on TikTok Shop in Singapore:
 the seller has many SKUs, every SKU needs fresh short videos, and shoots are slow and costly. So I built a small
