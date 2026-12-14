@@ -50,10 +50,11 @@
 </head>
 <body>
 <div class="wrap">
-  <div class="eyebrow">Self-initiated pilot · BytePlus Seedance · Singapore</div>
-  <h1>From product photos to TikTok-style outfit videos, piloted with two Singapore fashion brands</h1>
-  <p class="lede">I built a Seedance pipeline with automated QC and cost tracking, ran it as a pilot for one brand,
-  measured it against human review, and onboarded a second brand by writing one config file.</p>
+  <div class="eyebrow">Pilot for e-commerce fashion sellers · BytePlus Seedance · Singapore</div>
+  <h1>The cheapest AI videos I made turned out to be the most expensive</h1>
+  <p class="lede">A pilot for fashion sellers on TikTok Shop and other e-commerce platforms: turning product photos
+  into outfit videos. Of 15 videos, 0 of the 9 low-resolution ones were usable; at 1080p, 3 of 6 were.
+  Paying more per video made each usable video cheaper.</p>
 
   <div class="videos">
     <figure>
@@ -69,10 +70,18 @@
 
   <div class="stats">
     <div class="stat"><b>15 → 3</b><span>videos generated → approved by human review</span></div>
-    <div class="stat"><b>64%</b><span>AI QC agreement with human review</span></div>
+    <div class="stat"><b>0 of 9</b><span>low-resolution videos usable (1080p: 3 of 6)</span></div>
     <div class="stat"><b>≈ USD 9</b><span>per approved video with the tiered flow (pilot average: ≈ USD 20)</span></div>
-    <div class="stat"><b>1 file</b><span>to onboard brand 2, no code changes</span></div>
+    <div class="stat"><b>64%</b><span>AI QC agreement with human review</span></div>
   </div>
+
+  <h2>What I found</h2>
+  <table>
+    <tr><th></th><th>Common approach</th><th>What I did</th><th>Result</th></tr>
+    <tr><td><b>Cost</b></td><td>Run cheap settings many times to save money</td><td>Test ideas at 480p (≈ USD 1), pay for 1080p (≈ USD 8) once the idea works</td><td>≈ USD 20 per usable video in the pilot; ≈ USD 9 estimated with this flow</td></tr>
+    <tr><td><b>Quality</b></td><td>Trust the AI check, or eyeball every video</td><td>Checked the AI QC against my own review of 15 videos</td><td>64% agreement; all 4 wrong approvals were about sharpness or subject size, so a person still signs off</td></tr>
+    <tr><td><b>Reuse</b></td><td>Write new prompts for every brand</td><td>Turned the shot into a template; each brand is one config file</td><td class="good">Brand 2 took one JSON file and no code changes</td></tr>
+  </table>
 
   <h2>How the work maps to a forward-deployed pilot</h2>
   <div class="cards">
