@@ -1,4 +1,4 @@
-# AI Fashion Video Pilot: product photos to TikTok-style outfit videos
+# AI Fashion Video Pilot for e-commerce sellers: what a usable video really costs
 
 > **Independent concept by Rachelle (Congrui) Liu.** Not affiliated with, sponsored or endorsed by Topazette,
 > Love Bonito or TikTok. All people in the videos are AI-generated. Brand product photos are not included in this
@@ -17,10 +17,22 @@ https://github.com/user-attachments/assets/bd99ae35-b7c2-444b-87bb-b7ece034f438
 
 https://github.com/user-attachments/assets/778a479b-8a8e-4fce-977c-680f66953c10
 
-I wanted to see what a Creative AI pilot could look like for a fashion seller on TikTok Shop in Singapore:
-the seller has many SKUs, every SKU needs fresh short videos, and shoots are slow and costly. So I built a small
-pipeline on BytePlus ModelArk (Seedance for video, Seedream for scenes, a vision LLM for QC), ran it as a pilot
-for one brand, measured it, and then reused it for a second brand by writing one config file.
+**The cheapest AI videos I made turned out to be the most expensive.**
+
+I built this pilot for fashion sellers on TikTok Shop and other e-commerce platforms in Singapore. They list many
+SKUs, every SKU needs fresh short videos, and shoots are slow and costly. I made 15 outfit videos on BytePlus
+ModelArk (Seedance for video, Seedream for scenes, a vision LLM for QC). 0 of the 9 low-resolution videos were
+usable. At 1080p, 3 of 6 were. Paying more per video made each usable video cheaper.
+
+## What I found
+
+| | Common approach | What I did | Result |
+|---|---|---|---|
+| Cost | Run cheap settings many times to save money | Test ideas at 480p (about USD 1), pay for 1080p (about USD 8) once the idea works | About USD 20 per usable video in the pilot; around USD 9 estimated with this flow |
+| Quality | Trust the AI check, or eyeball every video | Checked the AI QC against my own review of 15 videos | 64% agreement. All 4 wrong approvals were about sharpness or subject size on a phone, so a person still signs off |
+| Reuse | Write new prompts for every brand | Turned the shot into a template; each brand is one config file | Brand 2 (Love Bonito) took one JSON file and no code changes |
+
+## Pilot numbers
 
 | | |
 |---|---|
