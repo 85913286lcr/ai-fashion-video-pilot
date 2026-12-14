@@ -4,7 +4,16 @@
 > Love Bonito or TikTok. All people in the videos are AI-generated. Brand product photos are not included in this
 > repo; they were used as references from the brands' public product pages.
 
-**Watch the two videos:** [project page](https://85913286lcr.github.io/ai-fashion-video-pilot/)
+<table>
+<tr>
+<td align="center"><a href="https://85913286lcr.github.io/ai-fashion-video-pilot/"><img src="docs/media/topazette_poster.jpg" width="300" alt="Topazette video"></a><br><b>Brand 1 · Topazette</b> · summer edit</td>
+<td align="center"><a href="https://85913286lcr.github.io/ai-fashion-video-pilot/"><img src="docs/media/lovebonito_poster.jpg" width="300" alt="Love Bonito video"></a><br><b>Brand 2 · Love Bonito</b> · workday edit</td>
+</tr>
+</table>
+
+▶ **Watch both 15-second videos:** [project page](https://85913286lcr.github.io/ai-fashion-video-pilot/) · or play them here:
+
+<!-- VIDEOS: drag topazette.mp4 and lovebonito.mp4 here in the GitHub editor -->
 
 I wanted to see what a Creative AI pilot could look like for a fashion seller on TikTok Shop in Singapore:
 the seller has many SKUs, every SKU needs fresh short videos, and shoots are slow and costly. So I built a small
