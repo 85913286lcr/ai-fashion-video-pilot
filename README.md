@@ -31,6 +31,9 @@ for one brand, measured it, and then reused it for a second brand by writing one
 | Cost per approved video with the tiered flow | about USD 9 when the 1080p final passes on the first try (one 480p test + one 1080p final) |
 | Second brand onboarding | 1 JSON config file, no code changes |
 
+**How I ran it:** the stages, gates, metrics and the feedback I would send to the product team are in
+[docs/pilot_playbook.md](docs/pilot_playbook.md).
+
 ## The template
 
 One continuous 15-second shot at a Singapore pedestrian crossing. She waits for the green man; four tall
