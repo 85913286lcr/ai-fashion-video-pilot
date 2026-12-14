@@ -1,0 +1,66 @@
+{
+  "brand": "Topazette",
+  "style": "romantic summer florals",
+  "product_dir": "brand/topazette",
+  "face_crop": 0.26,
+  "woman": "One young Southeast Asian woman (fictional), long dark wavy hair, natural makeup,",
+  "scene_short": "Joo Chiat, Singapore: pastel Peranakan shophouses, pedestrian crossing",
+  "light": "natural tropical daylight",
+  "plate_prompts": [
+    "Photorealistic street photo, no people, no cars, no text, no readable signs, no logos. Vertical 9:16, sharp focus. Camera at chest height on the near kerb, looking straight across a NARROW one-lane road (about 5 metres wide) at the far pavement. Framed like a full-body fashion portrait of a person standing on the far pavement in the centre: that empty standing spot is in the middle of the frame. Only a thin strip of asphalt and a few white zebra-crossing stripes at the bottom of the frame; little sky. A Singapore pedestrian traffic-light pole with the red standing man lit stands at the LEFT edge, not in the centre. Singapore black-and-white striped kerb. Bright tropical daylight. Location: Koon Seng Road in Joo Chiat, Singapore: colourful two-storey Peranakan shophouses in pastel mint, pink, yellow and blue, ornate ceramic tiles, carved timber shutters, five-foot-way arcade."
+  ],
+  "vehicles": [
+    "a bright red double-decker bus with no text and no logos",
+    "a tall white refrigerated box truck",
+    "an orange-yellow school bus with no text",
+    "a dark green single-deck city bus with no text and no logos"
+  ],
+  "walk_style": "a natural, relaxed stride, arms swinging softly",
+  "wind": "a warm, steady sea breeze blows the whole time; her hair strands and every hem keep moving softly in the same direction, stronger in short gusts.",
+  "fidelity_notes": "the black-and-white toile dress is STRAPLESS (bare shoulders, no straps).",
+  "qc_style": "feminine summer look: sandals or low heels",
+  "looks": [
+    {
+      "product": "1_black_toile_strapless_midi",
+      "desc": "black-and-white toile strapless mermaid midi dress",
+      "shoes": "black strappy heels",
+      "accessories": "a small black handbag",
+      "action": "she looks down at her phone in one hand while the pedestrian light shows the red man, then lifts her eyes straight to the camera with a small smile as the breeze lifts her hem.",
+      "label": "Black Toile Mermaid Midi"
+    },
+    {
+      "product": "2_white_floral_cami_maxi",
+      "desc": "white floral cami maxi dress",
+      "shoes": "nude flat sandals",
+      "accessories": "a small cream handbag",
+      "action": "she faces the camera, rests one hand on her hip, and a gust blows her hair across her shoulder, which she brushes back.",
+      "label": "White Floral Maxi"
+    },
+    {
+      "product": "5_blue_toile_puff_set",
+      "desc": "blue toile puff-sleeve crop top and mini skirt set",
+      "shoes": "nude low heels",
+      "accessories": "a small black handbag",
+      "action": "she adjusts her bag strap, looks into the camera and gives a playful smile as the wind plays with her hair.",
+      "label": "Blue Toile Puff Set"
+    },
+    {
+      "product": "7_pink_ruffle_maxi",
+      "desc": "pale pink ruffled maxi dress",
+      "shoes": "nude flat sandals",
+      "accessories": "a small cream handbag",
+      "action": "she makes a small half-turn to one side and back, so the ruffles swing, then flutter in the breeze.",
+      "label": "Pink Ruffle Maxi"
+    },
+    {
+      "product": "6_burgundy_ruched_midi",
+      "desc": "burgundy ruched satin cami midi dress",
+      "shoes": "nude heels",
+      "accessories": "a small cream handbag",
+      "action": "she looks up as the pedestrian light is about to change.",
+      "label": "Burgundy Ruched Midi"
+    }
+  ],
+  "hook": "5 summer looks.|1 Singapore crossing.",
+  "end_line": "Topazette|Summer Edit"
+}

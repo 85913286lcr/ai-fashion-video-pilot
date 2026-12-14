@@ -1,0 +1,67 @@
+{
+  "brand": "Love Bonito",
+  "style": "modern city professional, minimal and polished",
+  "product_dir": "brand/brand2",
+  "face_crop": 0.2,
+  "woman": "One Southeast Asian woman (fictional) in her late twenties, sleek shoulder-length dark hair, polished natural makeup, confident city-professional look,",
+  "scene_short": "Singapore CBD (Telok Ayer / Tanjong Pagar): conservation shophouses with glass office towers behind, pedestrian crossing",
+  "light": "bright, clean morning daylight",
+  "plate_prompts": [
+    "Photorealistic street photo, no people, no cars, no text, no readable signs, no logos. Vertical 9:16, sharp focus. Camera at chest height on the near kerb, looking straight across a NARROW one-lane road (about 5 metres wide) at the far pavement. Framed like a full-body fashion portrait of a person standing on the far pavement in the centre: that empty standing spot is in the middle of the frame. Only a thin strip of asphalt and a few white zebra-crossing stripes at the bottom of the frame; little sky. A Singapore pedestrian traffic-light pole with the red standing man lit stands at the LEFT edge, not in the centre. Singapore black-and-white striped kerb. Bright clean morning daylight. Location: Telok Ayer Street in Singapore's CBD: a row of restored white and cream two-storey conservation shophouses with dark green shutters and a five-foot-way arcade, and directly behind them modern glass-and-steel office towers rising into a blue sky. Calm, polished, city-professional mood.",
+    "Photorealistic street photo, no people, no cars, no text, no readable signs, no logos. Vertical 9:16, sharp focus. Camera at chest height on the near kerb, looking straight across a NARROW one-lane road (about 5 metres wide) at the far pavement. Framed like a full-body fashion portrait of a person standing on the far pavement in the centre: that empty standing spot is in the middle of the frame. Only a thin strip of asphalt and a few white zebra-crossing stripes at the bottom of the frame; little sky. A Singapore pedestrian traffic-light pole with the red standing man lit stands at the LEFT edge, not in the centre. Singapore black-and-white striped kerb. Bright clean morning daylight. Location: Tanjong Pagar, Singapore CBD: a pale grey and white Art Deco shophouse corner with a cafe-style arcade, and behind it sleek glass skyscrapers reflecting the sky. Minimal, modern, city-professional mood."
+  ],
+  "vehicles": [
+    "a bright red double-decker bus with no text and no logos",
+    "a tall white box truck",
+    "a dark green single-deck city bus with no text and no logos",
+    "a tall silver delivery van"
+  ],
+  "walk_style": "a confident, purposeful stride like walking to the office, arms swinging naturally",
+  "wind": "a light morning breeze blows the whole time; her hair and the hems of each outfit move softly and naturally in the same direction.",
+  "fidelity_notes": "the black dress has ONE sheer lace sleeve on one shoulder only; the yellow and lavender dresses are halter-neck; the white look is a tweed jacket worn over a matching white mini dress.",
+  "qc_style": "urban office-professional accessories: structured leather bags, slim watch, small earrings, pointed heels or slingbacks",
+  "looks": [
+    {
+      "product": "1_black_lace_sleeve_midi",
+      "desc": "black midi dress with one sheer lace sleeve",
+      "shoes": "black pointed slingback heels",
+      "accessories": "a structured black leather tote bag and a slim gold watch",
+      "action": "she glances at her watch while the pedestrian light shows the red man, then looks up at the camera with a calm, confident smile.",
+      "label": "Black Lace-Sleeve Midi"
+    },
+    {
+      "product": "2_butter_yellow_halter_maxi",
+      "desc": "butter-yellow one-shoulder halter maxi dress",
+      "shoes": "nude kitten heels",
+      "accessories": "a tan leather shoulder bag and small gold hoop earrings",
+      "action": "she takes a sip from a plain white takeaway coffee cup and looks down the road.",
+      "label": "Butter Yellow Halter Maxi"
+    },
+    {
+      "product": "3_lavender_cross_halter_maxi",
+      "desc": "lavender cross-front halter maxi dress",
+      "shoes": "white block-heel sandals",
+      "accessories": "a cream structured handbag and sunglasses",
+      "action": "the breeze lifts her skirt and she pushes her sunglasses up onto her head, looking into the camera.",
+      "label": "Lavender Halter Maxi"
+    },
+    {
+      "product": "4_mint_satin_cowl_midi",
+      "desc": "mint satin cowl-neck midi dress with ruffled straps",
+      "shoes": "nude strappy low heels",
+      "accessories": "pearl stud earrings and a slim beige clutch",
+      "action": "standing in the same spot at the same crossing, she tucks her hair behind one ear, smooths the satin at her waist with one hand and makes a small quarter-turn to show the cowl neckline, then faces the camera again; the background stays exactly the same street.",
+      "label": "Mint Satin Cowl Midi"
+    },
+    {
+      "product": "5_white_tweed_jacket_set",
+      "desc": "white tweed cropped jacket over a matching white mini dress",
+      "shoes": "white pointed slingbacks",
+      "accessories": "a black quilted leather shoulder bag with a thin chain (no logo)",
+      "action": "she straightens her jacket lapels and looks up as the pedestrian light is about to change.",
+      "label": "White Tweed Jacket Set"
+    }
+  ],
+  "hook": "5 workday looks.|1 CBD crossing.",
+  "end_line": "Love Bonito|Workday Edit"
+}

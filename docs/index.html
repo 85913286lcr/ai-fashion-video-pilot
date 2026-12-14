@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Fashion Video Pilot · Rachelle Liu</title>
+<meta name="description" content="A Seedance pipeline that turns product photos into TikTok-style outfit videos, piloted with two Singapore fashion brands.">
+<style>
+  :root { --ink:#14161a; --muted:#5d636e; --line:#e4e6ea; --accent:#fe2c55; --teal:#25c2c9; --bg:#fbfbfc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  .wrap { max-width:1040px; margin:0 auto; padding:40px 22px 60px; }
+  .eyebrow { font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-size:clamp(28px,4.2vw,44px); line-height:1.12; margin:10px 0 14px; letter-spacing:-.02em; }
+  .lede { font-size:18px; color:#30343b; max-width:760px; }
+  .videos { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:30px 0 10px; }
+  figure { margin:0; background:#000; border-radius:18px; overflow:hidden; position:relative; }
+  video { width:100%; display:block; aspect-ratio:9/16; object-fit:cover; }
+  figcaption { position:absolute; left:12px; top:12px; background:rgba(255,255,255,.92); padding:6px 12px; border-radius:999px; font-size:13px; font-weight:600; }
+  .note { font-size:13px; color:var(--muted); margin-bottom:34px; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:8px 0 44px; }
+  .stat { background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px; }
+  .stat b { display:block; font-size:30px; letter-spacing:-.02em; }
+  .stat span { font-size:14px; color:var(--muted); }
+  h2 { font-size:24px; margin:40px 0 14px; letter-spacing:-.01em; }
+  .cards { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card .tag { font-size:12px; font-weight:700; color:var(--accent); letter-spacing:.06em; text-transform:uppercase; }
+  .card p { margin:6px 0 0; color:#30343b; font-size:15px; }
+  table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; font-size:15px; }
+  th, td { text-align:left; padding:11px 14px; border-bottom:1px solid var(--line); }
+  th { background:#f3f4f6; font-size:13px; color:var(--muted); font-weight:600; }
+  tr:last-child td { border-bottom:none; }
+  .good { color:#0a8a5c; font-weight:600; }
+  ul.lessons { padding-left:20px; }
+  ul.lessons li { margin:8px 0; }
+  .strip { width:100%; border-radius:14px; border:1px solid var(--line); display:block; margin:10px 0 4px; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+  .btn { display:inline-block; padding:11px 18px; border-radius:999px; background:var(--ink); color:#fff; text-decoration:none; font-weight:600; font-size:15px; }
+  .btn.alt { background:#fff; color:var(--ink); border:1px solid var(--line); }
+  footer { margin-top:46px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  @media (max-width:760px) {
+    .videos { grid-template-columns:1fr 1fr; gap:10px; }
+    .stats { grid-template-columns:1fr 1fr; }
+    .cards { grid-template-columns:1fr; }
+    figcaption { font-size:11px; padding:4px 9px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Self-initiated pilot · BytePlus Seedance · Singapore</div>
+  <h1>From product photos to TikTok-style outfit videos, piloted with two Singapore fashion brands</h1>
+  <p class="lede">I built a Seedance pipeline with automated QC and cost tracking, ran it as a pilot for one brand,
+  measured it against human review, and onboarded a second brand by writing one config file.</p>
+
+  <div class="videos">
+    <figure>
+      <video src="media/topazette.mp4" poster="media/topazette_poster.jpg" autoplay muted loop playsinline controls preload="metadata"></video>
+      <figcaption>Brand 1 · Topazette · summer edit</figcaption>
+    </figure>
+    <figure>
+      <video src="media/lovebonito.mp4" poster="media/lovebonito_poster.jpg" autoplay muted loop playsinline controls preload="metadata"></video>
+      <figcaption>Brand 2 · Love Bonito · workday edit</figcaption>
+    </figure>
+  </div>
+  <p class="note">Each video is one continuous 15-second Seedance generation (1080p). Every person shown is AI-generated.</p>
+
+  <div class="stats">
+    <div class="stat"><b>15 → 3</b><span>videos generated → approved by human review</span></div>
+    <div class="stat"><b>64%</b><span>AI QC agreement with human review</span></div>
+    <div class="stat"><b>≈ USD 9</b><span>per approved video with the tiered flow (pilot average: ≈ USD 20)</span></div>
+    <div class="stat"><b>1 file</b><span>to onboard brand 2, no code changes</span></div>
+  </div>
+
+  <h2>How the work maps to a forward-deployed pilot</h2>
+  <div class="cards">
+    <div class="card"><div class="tag">1 · Discovery</div><h3>One use case, clear acceptance criteria</h3>
+      <p>Fashion sellers list many SKUs and each needs fresh short videos. Use case: one outfit-change video per collection. Criteria: outfit fidelity, no visible swap, one consistent person, sharp on a phone, no logos or text.</p></div>
+    <div class="card"><div class="tag">2 · Prototype</div><h3>Seedance + Seedream + vision QC</h3>
+      <p>Multi-reference Seedance 2.5 (street plate + 5 garments), Seedream street plates, and an LLM that reviews 16 frames against a 7-point checklist. Same prompt compared across Flash/Pro and 480p/720p/1080p.</p></div>
+    <div class="card"><div class="tag">3 · Pilot delivery</div><h3>Measured, then changed the plan</h3>
+      <p>All four false approvals by the AI QC were about sharpness and subject size, which the checklist did not test, so the next version adds them. After going over budget, I moved to a tiered flow: self-repair at 480p Flash, one 1080p Pro final.</p></div>
+    <div class="card"><div class="tag">4 · Productize</div><h3>Template + one config per brand</h3>
+      <p>Products, styling, actions, scene, vehicles and fidelity notes live in <code>brands/&lt;brand&gt;.json</code>. Love Bonito (city-professional, CBD scene) was added by writing that file.</p></div>
+  </div>
+
+  <h2>Quality vs cost on the same prompt (15 s clip)</h2>
+  <table>
+    <tr><th>Setting</th><th>Tokens</th><th>List cost</th><th>Render</th><th>Human pass rate</th></tr>
+    <tr><td>Seedance 2.5 Flash · 480p</td><td>144,512</td><td>USD 1.01</td><td>≈ 1 min</td><td>0 of 7</td></tr>
+    <tr><td>Seedance 2.5 Flash · 720p</td><td>324,900</td><td>USD 2.27</td><td>≈ 1 min</td><td>0 of 1</td></tr>
+    <tr><td>Seedance 2.5 Pro · 720p</td><td>324,900</td><td>USD 3.48</td><td>≈ 5 min</td><td>0 of 1</td></tr>
+    <tr><td>Seedance 2.5 Pro · 1080p</td><td>731,025</td><td>USD 7.82</td><td>≈ 5 min</td><td class="good">3 of 6</td></tr>
+  </table>
+
+  <h2>Five looks per brand</h2>
+  <img class="strip" src="media/topazette_5looks.jpg" alt="Five Topazette looks at a Joo Chiat crossing">
+  <img class="strip" src="media/lovebonito_5looks.jpg" alt="Five Love Bonito looks at a CBD crossing">
+
+  <h2>What I learned along the way</h2>
+  <ul class="lessons">
+    <li><b>Faces in input images are refused</b> by the privacy filter, so the template uploads no person at all: the street plate and garment photos (original model's head cropped off) are the references, and one continuous take keeps the same person.</li>
+    <li><b>An earlier fan-blade transition failed</b> because the blade was narrower than the person. I kept the structure of the official Dreamina skill prompt but switched to an occluder that is naturally bigger than a person: a bus or a truck.</li>
+    <li><b>The empty street sets the scale:</b> a wide plate made her tiny and soft; a closer crop made the fabric readable.</li>
+    <li><b>Small details need explicit rules:</b> one action per look reads more natural than a list; shoes are set per look; "check her reflection in a shop window" moved the whole scene, so actions now stay on the spot.</li>
+    <li><b>Input text is moderated too;</b> neutral catalogue wording plus a plainer fallback prompt resolved it.</li>
+  </ul>
+
+  <div class="cta">
+    <a class="btn" href="https://github.com/85913286lcr/ai-fashion-video-pilot">View the code on GitHub</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/congrui-liu/">Rachelle (Congrui) Liu on LinkedIn</a>
+  </div>
+
+  <footer>
+    Independent concept by Rachelle (Congrui) Liu. Not affiliated with, sponsored or endorsed by Topazette, Love Bonito or TikTok.
+    All people shown are AI-generated; brand product photos were used only as references and are not redistributed.
+    Built with the help of AI coding tools; design decisions, reviews and verdicts are my own.
+  </footer>
+</div>
+</body>
+</html>
